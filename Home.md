@@ -1,0 +1,1 @@
+The wiki is located [here](http://wiki.mcsweatshop.net/)
